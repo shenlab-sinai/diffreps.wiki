@@ -1,0 +1,4 @@
+About BedTools
+--------------
+
+BedTools can be downloaded here: <http://code.google.com/p/bedtools/>
